@@ -1,2 +1,0 @@
-C:/Users/USER/Desktop/tasktracker/project_tracker/android/app/.cxx/Debug/2o382q3g/armeabi-v7a/CMakeFiles/edit_cache.dir
-C:/Users/USER/Desktop/tasktracker/project_tracker/android/app/.cxx/Debug/2o382q3g/armeabi-v7a/CMakeFiles/rebuild_cache.dir
